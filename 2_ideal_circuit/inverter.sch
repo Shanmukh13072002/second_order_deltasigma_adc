@@ -1,0 +1,59 @@
+v {xschem version=3.4.8RC file_version=1.3}
+G {}
+K {}
+V {}
+S {}
+F {}
+E {}
+N 710 -870 710 -800 {lab=out}
+N 710 -970 710 -930 {lab=VDD}
+N 710 -740 710 -710 {lab=0}
+N 640 -900 670 -900 {lab=in}
+N 640 -900 640 -770 {lab=in}
+N 640 -770 670 -770 {lab=in}
+N 700 -900 760 -900 {lab=VDD}
+N 700 -770 760 -770 {lab=0}
+N 710 -970 760 -970 {lab=VDD}
+N 760 -970 760 -900 {lab=VDD}
+N 760 -770 760 -710 {lab=0}
+N 710 -710 760 -710 {lab=0}
+C {sg13cmos5l_pr/sg13_lv_nmos.sym} 690 -770 0 0 {name=M1
+l=0.13u
+w=1u
+ng=1
+m=1
+mm_ok=1
+model=sg13_lv_nmos
+spiceprefix=X
+}
+C {sg13cmos5l_pr/sg13_lv_pmos.sym} 690 -900 0 0 {name=M2
+l=0.13u
+w=2u
+ng=1
+m=1
+mm_ok=1
+model=sg13_lv_pmos
+spiceprefix=X
+}
+C {gnd.sym} 710 -710 0 0 {name=l1 lab=0}
+C {vdd.sym} 710 -970 0 0 {name=l2 lab=VDD}
+C {netlist.sym} 960 -900 0 0 {name=s1 
+only_toplevel=true
+value="
+.control
+save all
+op
+tran 10p 20n
+plot v(in) v(out)
+.endc
+"}
+C {ipin.sym} 640 -840 0 0 {name=p1 lab=in}
+C {opin.sym} 710 -830 0 0 {name=p2 lab=out}
+C {code_shown.sym} 970 -980 0 0 {name=s2 only_toplevel=false value=".lib cornerMOSlv.lib mos_tt"}
+C {vsource.sym} 360 -890 0 0 {name=Vdd value=1.5 savecurrent=false}
+C {vdd.sym} 360 -920 0 0 {name=l3 lab=VDD}
+C {gnd.sym} 360 -860 0 0 {name=l4 lab=0}
+C {vsource.sym} 470 -760 0 0 {name=Vin value="pulse(0 1.5 1n 50p 50p 2n 4n)" savecurrent=false}
+C {vdd.sym} 470 -790 0 0 {name=l5 lab=in
+}
+C {gnd.sym} 470 -730 0 0 {name=l6 lab=0}
