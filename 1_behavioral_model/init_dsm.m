@@ -1,0 +1,12 @@
+fs     = 1e6;
+Ts     = 1/fs;
+fB     = 1e3;
+M      = (fs/2)/fB;
+N      = 2^18;
+cycles = 97;
+fx     = cycles*fs/N;
+Delta  = 2;
+FS     = Delta/2;
+A      = 0.5*FS;
+Nskip  = 1000;
+Tsim   = (N+Nskip-1)*Ts;
