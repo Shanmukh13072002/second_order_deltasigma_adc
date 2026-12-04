@@ -9,36 +9,31 @@ N 190 -40 230 -40 {lab=0}
 N 190 -40 190 -20 {lab=0}
 N -690 -20 -670 -20 {lab=vinn}
 N -690 -60 -670 -60 {lab=Vinp}
-N 520 -70 590 -70 {lab=#net1}
-N -130 -190 -20 -190 {lab=#net2}
-N -130 -190 -130 -100 {lab=#net2}
-N -300 -100 -250 -100 {lab=#net3}
-N -300 -100 -300 -60 {lab=#net3}
-N -630 -100 -530 -100 {lab=#net4}
-N -630 -100 -630 -70 {lab=#net4}
-N -500 -60 -500 40 {lab=#net5}
-N -500 40 -360 40 {lab=#net5}
-N -360 -30 -360 40 {lab=#net5}
-N -360 -30 -340 -30 {lab=#net5}
-N -470 -100 -360 -100 {lab=#net6}
-N -370 -60 -360 -100 {lab=#net6}
-N -220 -60 -220 80 {lab=#net7}
-N -430 -30 -410 -30 {lab=#net7}
-N -430 -30 -430 80 {lab=#net7}
-N -430 80 -220 80 {lab=#net7}
-N -130 -100 -90 -100 {lab=#net2}
-N -190 -100 -130 -100 {lab=#net2}
-N 160 -100 230 -100 {lab=#net8}
-N 40 -190 160 -190 {lab=#net8}
-N 160 -190 160 -100 {lab=#net8}
-N 120 -100 160 -100 {lab=#net8}
-N 310 -200 310 -150 {lab=#net9}
+N -130 -190 -20 -190 {lab=#net1}
+N -130 -190 -130 -100 {lab=#net1}
+N -300 -100 -250 -100 {lab=#net2}
+N -300 -100 -300 -60 {lab=#net2}
+N -630 -100 -530 -100 {lab=#net3}
+N -630 -100 -630 -70 {lab=#net3}
+N -500 -60 -500 40 {lab=#net4}
+N -500 40 -360 40 {lab=#net4}
+N -360 -30 -360 40 {lab=#net4}
+N -360 -30 -340 -30 {lab=#net4}
+N -470 -100 -360 -100 {lab=#net5}
+N -370 -60 -360 -100 {lab=#net5}
+N -220 -60 -220 80 {lab=#net6}
+N -430 -30 -410 -30 {lab=#net6}
+N -430 -30 -430 80 {lab=#net6}
+N -430 80 -220 80 {lab=#net6}
+N -130 -100 -90 -100 {lab=#net1}
+N -190 -100 -130 -100 {lab=#net1}
+N 160 -100 230 -100 {lab=#net7}
+N 40 -190 160 -190 {lab=#net7}
+N 160 -190 160 -100 {lab=#net7}
+N 120 -100 160 -100 {lab=#net7}
+N 310 -200 310 -150 {lab=#net8}
 N 310 10 310 40 {lab=0}
-N -370 170 -30 170 {lab=#net10}
-N -370 -0 -370 170 {lab=#net10}
-N 520 -70 520 170 {lab=#net1}
-N 410 -70 520 -70 {lab=#net1}
-N 100 170 520 170 {lab=#net1}
+N 410 -70 590 -70 {lab=#net9}
 C {capa.sym} -330 -100 3 0 {name=C1
 m=1
 value=1p
@@ -75,8 +70,7 @@ C {gnd.sym} -620 -240 0 0 {name=l9 lab=0}
 C {vsource.sym} -500 70 0 0 {name=Vphil1 value="Pulse(0 1.8 0 100p 100p 8n 20n)"}
 C {vsource.sym} -220 110 0 0 {name=Vphil2 value="Pulse(0 1.8 10 100p 100p 8n 20n)"}
 C {gnd.sym} -500 100 0 0 {name=l10 lab=0}
-C {/foss/designs/drms/2_ideal_circuit/ideal_opamp.sym} 60 -90 0 0 {name=x2}
-C {/foss/designs/drms/2_ideal_circuit/inverter.sym} 670 -70 0 0 {name=x3}
+C {ideal_opamp.sym} 60 -90 0 0 {name=x2}
 C {capa.sym} 10 -190 3 0 {name=C3
 m=1
 value=1p
@@ -87,5 +81,4 @@ C {vsource.sym} 310 -230 0 0 {name=Vdd1 value=1.8 savecurrent=false}
 C {vdd.sym} 310 -260 0 0 {name=l3 lab=VDD}
 C {gnd.sym} -220 140 0 0 {name=l4 lab=0}
 C {gnd.sym} 310 40 0 0 {name=l5 lab=0}
-C {/foss/designs/drms/2_ideal_circuit/inverter.sym} 20 170 2 0 {name=x4}
-C {opin.sym} 720 -70 0 0 {name=p3 lab=out}
+C {gnd.sym} -90 -80 0 0 {name=l11 lab=0}
