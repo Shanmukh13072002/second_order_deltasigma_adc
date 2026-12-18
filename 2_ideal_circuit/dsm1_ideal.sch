@@ -15,32 +15,21 @@ N -410 -80 -360 -80 {lab=#net3}
 N -590 -80 -550 -80 {lab=#net4}
 N -750 -190 -660 -190 {lab=Vin}
 N -750 -190 -750 -150 {lab=Vin}
-N 110 -180 260 -180 {lab=#net5}
-N 40 -280 110 -280 {lab=#net5}
-N 110 -280 110 -180 {lab=#net5}
-N 60 -180 110 -180 {lab=#net5}
+N 40 -280 110 -280 {lab=out}
+N 110 -280 110 -180 {lab=out}
+N 60 -180 110 -180 {lab=out}
 N -120 -190 -90 -190 {lab=0}
-N -160 -280 -20 -280 {lab=#net6}
-N -160 -190 -160 -170 {lab=#net6}
-N -160 -170 -90 -170 {lab=#net6}
-N -220 -190 -160 -190 {lab=#net6}
-N -160 -280 -160 -190 {lab=#net6}
-N 440 -150 570 -150 {lab=#net7}
-N 740 -150 810 -150 {lab=out}
-N 740 -150 740 60 {lab=out}
-N 700 -150 740 -150 {lab=out}
-N -20 60 740 60 {lab=out}
-N -510 -50 -510 60 {lab=#net8}
-N -510 60 -150 60 {lab=#net8}
+N -160 -280 -20 -280 {lab=#net5}
+N -160 -190 -160 -170 {lab=#net5}
+N -160 -170 -90 -170 {lab=#net5}
+N -220 -190 -160 -190 {lab=#net5}
+N -160 -280 -160 -190 {lab=#net5}
+N -510 -50 -510 60 {lab=out}
+N -510 60 250 60 {lab=out}
 N -790 -190 -750 -190 {lab=Vin}
-N 610 -260 630 -260 {lab=Vdd}
-N 630 -260 630 -210 {lab=Vdd}
-N 630 -50 640 -50 {lab=vss}
-N 630 -90 630 -50 {lab=vss}
-N -90 180 -80 180 {lab=vss}
-N -90 120 -90 180 {lab=vss}
-N -90 -30 -80 -30 {lab=Vdd}
-N -80 -30 -80 -0 {lab=Vdd}
+N 250 -180 310 -180 {lab=out}
+N 250 -180 250 60 {lab=out}
+N 110 -180 250 -180 {lab=out}
 C {ideal_opamp.sym} 60 -180 0 0 {name=x2}
 C {capa.sym} 10 -280 3 0 {name=C3
 m=1
@@ -84,12 +73,5 @@ C {gnd.sym} -250 -90 0 0 {name=l12 lab=0}
 C {vsource.sym} -750 -120 0 0 {name=Vin value=0.2 savecurrent=false}
 C {gnd.sym} -750 -90 0 0 {name=l13 lab=0}
 C {gnd.sym} -320 -50 0 0 {name=l3 lab=0}
-C {ota-5t.sym} 340 -150 0 0 {name=x1}
-C {inverter.sym} 650 -150 0 0 {name=x3}
-C {inverter.sym} -100 60 2 0 {name=x4}
 C {ipin.sym} -790 -190 0 0 {name=p30 lab=Vin}
-C {opin.sym} 810 -150 0 0 {name=p29 lab=out}
-C {ipin.sym} 610 -260 0 0 {name=p28 lab=Vdd}
-C {iopin.sym} 640 -50 0 0 {name=p8 lab=vss}
-C {iopin.sym} -80 180 0 0 {name=p1 lab=vss}
-C {ipin.sym} -90 -30 0 0 {name=p2 lab=Vdd}
+C {opin.sym} 310 -180 0 0 {name=p29 lab=out}
